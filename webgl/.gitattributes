@@ -1,0 +1,6 @@
+gitattributes
+*.unityweb binary
+*.data binary
+*.wasm binary
+*.gz binary
+*.symbols.json binary
